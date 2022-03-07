@@ -228,6 +228,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/qcom/sdm660_64/excluded-input-devices.xml:system/etc/excluded-input-devices.xml
 
+#Disable CNSS_CLI
+TARGET_NO_USE_CNSS_CLI := true
+
 # WLAN host driver
 ifneq ($(WLAN_CHIPSET),)
 PRODUCT_PACKAGES += $(WLAN_CHIPSET)_wlan.ko
