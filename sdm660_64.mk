@@ -525,4 +525,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # Now, Pickup other split product.mk files:
 ###################################################################################
 $(call inherit-product-if-exists, vendor/qcom/defs/product-defs/legacy/*.mk)
+$(call inherit-product-if-exists, vendor/qcom/defs/product-defs/vendor/smcinvoke_vendor_proprietary_product.mk)
 ###################################################################################
